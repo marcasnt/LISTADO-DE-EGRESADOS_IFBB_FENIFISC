@@ -207,12 +207,12 @@ function App() {
                 <select
                   value={selectedCurso}
                   onChange={(e) => setSelectedCurso(e.target.value)}
-                  className="form-select form-select-lg border-dark bg-white text-dark"
-                  style={{ color: "#212529" }}
+                  className="form-select form-select-lg border-dark"
+                  style={{ backgroundColor: "#ffffff", color: "#212529" }}
                 >
-                  <option value="all">Todos los cursos</option>
+                  <option value="all" style={{ backgroundColor: "#ffffff", color: "#212529" }}>Todos los cursos</option>
                   {(activeTab === "ifbb" ? ifbbCursos : fenifiscCursos).map((curso) => (
-                    <option key={curso} value={curso} style={{ color: "#212529" }}>{curso}</option>
+                    <option key={curso} value={curso} style={{ backgroundColor: "#ffffff", color: "#212529" }}>{curso}</option>
                   ))}
                 </select>
               </div>

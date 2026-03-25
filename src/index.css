@@ -133,6 +133,17 @@ tbody tr:nth-child(n+11) { animation-delay: 0.1s; }
 
 /* Select option styling */
 select option {
-  background-color: #1f2937;
-  color: white;
+  background-color: #ffffff;
+  color: #212529;
+}
+
+/* Override for form-select to ensure white background */
+.form-select {
+  background-color: #ffffff !important;
+  color: #212529 !important;
+}
+
+.form-select option {
+  background-color: #ffffff !important;
+  color: #212529 !important;
 }
